@@ -1,11 +1,10 @@
 Welcome to the capstone_backpack wiki!
 
-# python group project plan
-## project title: Flask of Joe
+# Capstone Project Plan
+## project title: Backpack
 
 ## recommended daily planning schedule
 
-im assuming this schedule is for this week
 
 | Day	 | Tasks to Work On| 	Design Docs Due |
 | :--------- | :------------------------- | :------------------- |
