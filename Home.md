@@ -40,28 +40,18 @@ Full-stack projects will be evaluated against the following "Minimal Viable Prod
 In order for this to be considered complete, you must have the first three criteria completed. In addition to that, you will also need to have four of your features demonstrating the checklist under item 4. After the following section is a list of required features if you decide to clone one of the sites from the list above.
 
 ## feature list
+Backpack
+- Each new user has a empty backpack on login/sign up
+- each user can see their backpack 
+- users can update their backpack by adding or updating study items
+- users can delete individual items in their backpack
 
-cart:
-- a new instance of a cart is created upon a new user created
-- read/ see the users instance of the cart
-- add products from the cart and change the quantity of the cart
-- delete/ remove products if you change your mind, or on a purchase clear your cart 
+Courses
+- users can create a new course and input new study materials in it
+- users can see courses made by other users and favorite 
+- users can update and change courses that they made
+- users can delete courses that they made
 
-coffee:
-- make new products and put them up for sale
-- see products that you've made or that others have up for sale
-- update your product listing 
-- delete your products
-
-reviews: (not full crud)
-- create a new review on a product you've have
-- see reviews that others have made
-- delete a review that you've made on a product
-
-favorites: (not full crud)
-- start a new group with your hand picked favorites
-- see that list in a new page
-- remove an item from your list
 
 ### extra
 
@@ -73,7 +63,7 @@ search:
 
 # css ideas
 - nav bar
-  - categories drop down menu
+  - categories nav bar
   - user profile access
-  - cart
-- light brown background to match coffee theme?
+  - light purple theme
+ 
