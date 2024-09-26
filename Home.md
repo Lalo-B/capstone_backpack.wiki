@@ -42,15 +42,34 @@ In order for this to be considered complete, you must have the first three crite
 ## feature list
 Backpack
 - Each new user has a empty backpack on login/sign up
-- each user can see their backpack 
+- each user can see their backpack. their backpack will have all the study items they make and save
 - users can update their backpack by adding or updating study items
 - users can delete individual items in their backpack
 
-Courses
-- users can create a new course and input new study materials in it
-- users can see courses made by other users and favorite 
-- users can update and change courses that they made
-- users can delete courses that they made
+Courses will just be a category for the flash cards not a whole feature
+
+Flash cards
+- users can create a new set of flash cards
+- users can see their flash cards and flash cards others made
+- users can update and change flash cards they've made
+- users can delete flash cards they've made
+
+Flash card images
+- users can add images to their flash cards
+- users can update the image on a flash card
+- users can see the flash cards with the image on it
+- users can remove images off of a flash card without deleting the whole card
+
+Study Guides
+- users can make a new study guide that is pretty much just pages * this is interesting
+- users can update the study guide as they like
+- users can see their study guides
+- users can delete study guides they make
+
+
+study guide images seems crazy because we have to worry about the placement
+
+
 
 
 ### extra
