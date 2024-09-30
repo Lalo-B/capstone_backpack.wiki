@@ -40,7 +40,9 @@ Full-stack projects will be evaluated against the following "Minimal Viable Prod
 In order for this to be considered complete, you must have the first three criteria completed. In addition to that, you will also need to have four of your features demonstrating the checklist under item 4. After the following section is a list of required features if you decide to clone one of the sites from the list above.
 
 ## feature list
-Backpack
+
+Backpack - almost like their favorites area to store everything 
+do the reducer with just id: study_mat_id
 - Each new user has a empty backpack on login/sign up
 - each user can see their backpack. their backpack will have all the study items they make and save
 - users can update their backpack by adding or updating study items
@@ -60,11 +62,13 @@ Flash card images
 - users can see the flash cards with the image on it
 - users can remove images off of a flash card without deleting the whole card
 
-Study Guides
-- users can make a new study guide that is pretty much just pages * this is interesting
-- users can update the study guide as they like
-- users can see their study guides
-- users can delete study guides they make
+Practice tests
+- users can create a new practice test
+- users can update the practice test questions and answers
+- users can see their tests
+- users can delete practice tests they make
+
+
 
 
 study guide images seems crazy because we have to worry about the placement
