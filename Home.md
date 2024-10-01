@@ -47,8 +47,8 @@ Flash card images
 - users can remove images off of a flash card without deleting the whole card
 
 Practice tests
-- users can create a new practice test
-- users can update the practice test questions and answers
+- users can create a new practice test in the create new test page which is a separate nav link from flash cards
+- users can update the practice test questions and answers from the manage materials page
 - users can see their tests and other tests in the home page in the tests section
 - users can delete practice tests they make from the manage materials page
 
