@@ -2,22 +2,6 @@ Welcome to the capstone_backpack wiki!
 
 # Capstone Project Plan
 ## project title: Backpack
-
-## recommended daily planning schedule
-
-
-| Day	 | Tasks to Work On| 	Design Docs Due |
-| :--------- | :------------------------- | :------------------- |
-| Monday	 | Select Project, Feature List | 	What site to clone |
-| Tuesday	 | Feature List, DB Schema | 	Feature List |
-| Wednesday  | 	DB Schema, User Stories | 	DB Schema |
-| Thursday	 | User Stories, Wire Frames (if your site is original)Set up Scrum Board (GitHub Projects) | 	User Stories |
-| Friday	 | Release & Review Project Starter	| Scrum Board |
-
-## project ideas
-
-- E-commerce site
-
 ## project features
 
 Full-stack projects will be evaluated against the following "Minimal Viable Product" features.
@@ -67,13 +51,6 @@ Practice tests
 - users can update the practice test questions and answers
 - users can see their tests
 - users can delete practice tests they make
-
-
-
-
-study guide images seems crazy because we have to worry about the placement
-
-
 
 
 ### extra
