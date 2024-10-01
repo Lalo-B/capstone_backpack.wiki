@@ -53,7 +53,13 @@ Practice tests
 - users can delete practice tests they make from the manage materials page
 
 
-### extra
+
+### extra / stretch goals
+
+Test taking:
+- users can take a practice test and see their grade after taking a test
+- users can add a timer to their tests as well
+- users can add notes to questions to show up when a question was answered correctly or incorrectly
 
 AWS:
 - host images of products
