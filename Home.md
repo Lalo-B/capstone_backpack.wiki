@@ -35,22 +35,22 @@ do the reducer with just id: study_mat_id
 Courses will just be a category for the flash cards not a whole feature
 
 Flash cards
-- users can create a new set of flash cards
-- users can see their flash cards and flash cards others made
-- users can update and change flash cards they've made
-- users can delete flash cards they've made
+- users can create a new set of flash cards using the create a new set button
+- users can see their flash cards and flash cards others made in the home page under the flash cards section
+- users can update and change flash cards they've made in the manage study materials page
+- users can delete flash cards they've made also in the manage materials page
 
 Flash card images
-- users can add images to their flash cards
-- users can update the image on a flash card
-- users can see the flash cards with the image on it
+- users can add images to their flash cards when creating a new set
+- users can update the image on a flash card in the manage materials page
+- users can see the flash cards with the image on it in the home page as well as the card set page
 - users can remove images off of a flash card without deleting the whole card
 
 Practice tests
 - users can create a new practice test
 - users can update the practice test questions and answers
-- users can see their tests
-- users can delete practice tests they make
+- users can see their tests and other tests in the home page in the tests section
+- users can delete practice tests they make from the manage materials page
 
 
 ### extra
