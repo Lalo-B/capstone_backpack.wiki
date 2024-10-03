@@ -4,8 +4,6 @@ Welcome to the capstone_backpack wiki!
 ## project title: Backpack
 ## project features
 
-Full-stack projects will be evaluated against the following "Minimal Viable Product" features.
-
 - New account creation, login, and guest/demo login
 - A production README file for your GitHub repository containing:
   - Brief explanation of what the app is and does
@@ -26,7 +24,6 @@ In order for this to be considered complete, you must have the first three crite
 ## feature list
 
 Backpack - almost like their favorites area to store everything 
-do the reducer with just id: study_mat_id
 - Each new user has a empty backpack on login/sign up
 - each user can see their backpack. their backpack will have all the study items they make and save
 - users can update their backpack by adding or updating study items
